@@ -1,0 +1,28 @@
+.card {
+  padding: 16px;
+}
+
+.task-item {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.task-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.message {
+  font-size: 14px;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+}
+
+.empty {
+  text-align: center;
+  color: gray;
+}

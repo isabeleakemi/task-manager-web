@@ -1,0 +1,13 @@
+.card {
+  padding: 16px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.spinner {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+}

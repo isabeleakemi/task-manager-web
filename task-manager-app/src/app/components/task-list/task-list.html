@@ -1,1 +1,21 @@
-<p>task-list works!</p>
+<mat-card class="card">
+  <h2>Lista de Tarefas</h2>
+
+  <div *ngIf="loading" class="center">
+    <mat-spinner></mat-spinner>
+  </div>
+
+  <div *ngIf="!loading && tasks.length === 0" class="empty">
+    Nenhuma tarefa ainda 😢
+  </div>
+
+  <div *ngFor="let task of tasks" class="task-item">
+    <div class="task-content">
+      <span class="message">{{ task.message }}</span>
+
+      <mat-chip [color]="getColor(task.status)" selected>
+        {{ task.status || 'Pending' }}
+      </mat-chip>
+    </div>
+  </div>
+</mat-card>
